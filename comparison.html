@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>المقارنات - CompareHub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-search-dollar"></i>
+                <span>CompareHub</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html">الرئيسية</a></li>
+                    <li><a href="comparison.html" class="active">المقارنات</a></li>
+                    <li><a href="about.html">عن الموقع</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>مقارنة المنتجات والخدمات</h1>
+            <p>اختر المنتجات التي تريد مقارنتها واتخذ القرار الأمثل</p>
+        </div>
+    </section>
+
+    <!-- Comparison Section -->
+    <section class="comparison-section">
+        <div class="container">
+            <!-- Filters -->
+            <div class="comparison-filters">
+                <button class="filter-btn active" data-category="all">الكل</button>
+                <button class="filter-btn" data-category="electronics">إلكترونيات</button>
+                <button class="filter-btn" data-category="courses">دورات تدريبية</button>
+                <button class="filter-btn" data-category="services">خدمات</button>
+                <button class="filter-btn" data-category="software">برمجيات</button>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="comparison-products">
+                <!-- Product 1 -->
+                <div class="product-card" data-id="1" data-category="electronics">
+                    <div class="product-image">
+                        <i class="fas fa-mobile-alt"></i>
+                    </div>
+                    <div class="product-details">
+                        <h3>iPhone 15 Pro Max</h3>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-dollar-sign"></i> السعر</span>
+                                <span class="meta-value">1,199$</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-star"></i> التقييم</span>
+                                <span class="meta-value">4.8/5</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-check"></i> الضمان</span>
+                                <span class="meta-value">سنة واحدة</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-shipping-fast"></i> التوصيل</span>
+                                <span class="meta-value">2-3 أيام</span>
+                            </div>
+                        </div>
+                        <button class="select-btn">اختيار للمقارنة</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card" data-id="2" data-category="electronics">
+                    <div class="product-image">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <div class="product-details">
+                        <h3>MacBook Pro M3</h3>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-dollar-sign"></i> السعر</span>
+                                <span class="meta-value">1,999$</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-star"></i> التقييم</span>
+                                <span class="meta-value">4.9/5</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-check"></i> الضمان</span>
+                                <span class="meta-value">سنة واحدة</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-shipping-fast"></i> التوصيل</span>
+                                <span class="meta-value">3-5 أيام</span>
+                            </div>
+                        </div>
+                        <button class="select-btn">اختيار للمقارنة</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card" data-id="3" data-category="electronics">
+                    <div class="product-image">
+                        <i class="fas fa-headphones"></i>
+                    </div>
+                    <div class="product-details">
+                        <h3>Sony WH-1000XM5</h3>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-dollar-sign"></i> السعر</span>
+                                <span class="meta-value">349$</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-star"></i> التقييم</span>
+                                <span class="meta-value">4.7/5</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-check"></i> الضمان</span>
+                                <span class="meta-value">سنة واحدة</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-shipping-fast"></i> التوصيل</span>
+                                <span class="meta-value">1-2 أيام</span>
+                            </div>
+                        </div>
+                        <button class="select-btn">اختيار للمقارنة</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card" data-id="4" data-category="electronics">
+                    <div class="product-image">
+                        <i class="fas fa-watch"></i>
+                    </div>
+                    <div class="product-details">
+                        <h3>Apple Watch Ultra 2</h3>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-dollar-sign"></i> السعر</span>
+                                <span class="meta-value">799$</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-star"></i> التقييم</span>
+                                <span class="meta-value">4.6/5</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-check"></i> الضمان</span>
+                                <span class="meta-value">سنتان</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-shipping-fast"></i> التوصيل</span>
+                                <span class="meta-value">2-4 أيام</span>
+                            </div>
+                        </div>
+                        <button class="select-btn">اختيار للمقارنة</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card" data-id="5" data-category="electronics">
+                    <div class="product-image">
+                        <i class="fas fa-tablet-alt"></i>
+                    </div>
+                    <div class="product-details">
+                        <h3>iPad Pro M4</h3>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-dollar-sign"></i> السعر</span>
+                                <span class="meta-value">1,099$</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-star"></i> التقييم</span>
+                                <span class="meta-value">4.8/5</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-check"></i> الضمان</span>
+                                <span class="meta-value">سنة واحدة</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-shipping-fast"></i> التوصيل</span>
+                                <span class="meta-value">2-3 أيام</span>
+                            </div>
+                        </div>
+                        <button class="select-btn">اختيار للمقارنة</button>
+                    </div>
+                </div>
+
+                <!-- Product 6 -->
+                <div class="product-card" data-id="6" data-category="electronics">
+                    <div class="product-image">
+                        <i class="fas fa-camera"></i>
+                    </div>
+                    <div class="product-details">
+                        <h3>Canon EOS R6 Mark II</h3>
+                        <div class="product-meta">
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-dollar-sign"></i> السعر</span>
+                                <span class="meta-value">2,499$</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-star"></i> التقييم</span>
+                                <span class="meta-value">4.7/5</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-check"></i> الضمان</span>
+                                <span class="meta-value">سنتان</span>
+                            </div>
+                            <div class="meta-item">
+                                <span class="meta-label"><i class="fas fa-shipping-fast"></i> التوصيل</span>
+                                <span class="meta-value">3-5 أيام</span>
+                            </div>
+                        </div>
+                        <button class="select-btn">اختيار للمقارنة</button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Compare Button -->
+            <div class="view-all" style="margin-top: 40px;">
+                <button class="view-all-btn" onclick="compareProducts()">
+                    <i class="fas fa-balance-scale"></i> مقارنة المنتجات المختارة
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Comparison Table Section -->
+    <section class="comparison-table-section" style="display: none;">
+        <div class="container">
+            <h2 class="section-title">جدول المقارنة</h2>
+            <div class="comparison-table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th class="criteria-col">المعيار</th>
+                            <th class="product-header">iPhone 15 Pro Max</th>
+                            <th class="product-header">MacBook Pro M3</th>
+                            <th class="product-header">Sony WH-1000XM5</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-dollar-sign"></i> السعر</td>
+                            <td>1,199$</td>
+                            <td class="winner">1,999$</td>
+                            <td class="winner">349$</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-star"></i> التقييم</td>
+                            <td class="winner">4.8/5</td>
+                            <td class="winner">4.9/5</td>
+                            <td>4.7/5</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-check"></i> الضمان</td>
+                            <td>سنة واحدة</td>
+                            <td class="winner">سنة واحدة</td>
+                            <td class="winner">سنة واحدة</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-shipping-fast"></i> التوصيل</td>
+                            <td class="winner">2-3 أيام</td>
+                            <td>3-5 أيام</td>
+                            <td class="winner">1-2 أيام</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-bolt"></i> الأداء</td>
+                            <td class="winner">ممتاز</td>
+                            <td class="winner">ممتاز</td>
+                            <td>جيد جداً</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-mobile-alt"></i> الشاشة</td>
+                            <td class="winner">6.7 بوصة OLED</td>
+                            <td>14 بوصة Liquid Retina</td>
+                            <td>-</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-battery-full"></i> البطارية</td>
+                            <td class="winner">29 ساعة</td>
+                            <td class="winner">18 ساعة</td>
+                            <td>30 ساعة</td>
+                        </tr>
+                        <tr>
+                            <td class="criteria-col"><i class="fas fa-link"></i> الرابط</td>
+                            <td><a href="product.html?id=1" class="details-btn">زيارة</a></td>
+                            <td><a href="product.html?id=2" class="details-btn">زيارة</a></td>
+                            <td><a href="product.html?id=3" class="details-btn">زيارة</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CompareHub</h3>
+                    <p>أفضل موقع لمقارنة المنتجات والخدمات بسهولة واحترافية</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="comparison.html">المقارنات</a></li>
+                        <li><a href="about.html">عن الموقع</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CompareHub - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Share Modal -->
+    <div class="share-modal" id="shareModal">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <h3>مشاركة المنتج</h3>
+            <div class="social-share">
+                <a href="#" class="facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" class="twitter"><i class="fab fa-twitter"></i></a>
+                <a href="#" class="whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="#" class="linkedin"><i class="fab fa-linkedin-in"></i></a>
+            </div>
+            <div class="copy-link">
+                <input type="text" value="" readonly>
+                <button>نسخ</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

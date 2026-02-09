@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CompareHub - أفضل موقع لمقارنة المنتجات والخدمات</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <i class="fas fa-search-dollar"></i>
+                <span>CompareHub</span>
+            </div>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="index.html" class="active">الرئيسية</a></li>
+                    <li><a href="comparison.html">المقارنات</a></li>
+                    <li><a href="about.html">عن الموقع</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>CompareHub</h1>
+                <p>أفضل موقع لمقارنة المنتجات والخدمات بسهولة واحترافية</p>
+                <div class="search-box">
+                    <input type="text" placeholder="ابحث عن منتج أو خدمة للمقارنة..." id="searchInput">
+                    <button class="search-btn">
+                        <i class="fas fa-search"></i> بحث
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section class="categories">
+        <div class="container">
+            <h2 class="section-title">فئات المنتجات والخدمات</h2>
+            <div class="categories-grid">
+                <a href="comparison.html?category=electronics" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-laptop"></i>
+                    </div>
+                    <h3>إلكترونيات</h3>
+                    <p>أجهزة كمبيوتر، هواتف، أجهزة لوحية</p>
+                </a>
+                <a href="comparison.html?category=courses" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>دورات تدريبية</h3>
+                    <p>دورات تعليمية، شهادات مهنية</p>
+                </a>
+                <a href="comparison.html?category=services" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-concierge-bell"></i>
+                    </div>
+                    <h3>خدمات</h3>
+                    <p>استشارات، تصميم، تسويق</p>
+                </a>
+                <a href="comparison.html?category=software" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-code"></i>
+                    </div>
+                    <h3>برمجيات</h3>
+                    <p>تطبيقات، برامج، أدوات</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Latest Comparisons Section -->
+    <section class="latest-comparisons">
+        <div class="container">
+            <h2 class="section-title">أحدث المقارنات</h2>
+            <div class="comparisons-table">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>المنتج / الخدمة</th>
+                            <th><i class="fas fa-dollar-sign"></i> السعر</th>
+                            <th><i class="fas fa-clock"></i> المدة</th>
+                            <th><i class="fas fa-star"></i> التقييم</th>
+                            <th>التفاصيل</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <i class="fas fa-mobile-alt product-icon"></i>
+                                    <span>iPhone 15 Pro Max</span>
+                                </div>
+                            </td>
+                            <td><span class="price">💲 1,199$</span></td>
+                            <td><span class="duration">⏰ متوفر</span></td>
+                            <td><span class="rating">⭐ 4.8/5</span></td>
+                            <td><a href="product.html?id=1" class="details-btn">عرض التفاصيل</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <i class="fas fa-laptop product-icon"></i>
+                                    <span>MacBook Pro M3</span>
+                                </div>
+                            </td>
+                            <td><span class="price">💲 1,999$</span></td>
+                            <td><span class="duration">⏰ متوفر</span></td>
+                            <td><span class="rating">⭐ 4.9/5</span></td>
+                            <td><a href="product.html?id=2" class="details-btn">عرض التفاصيل</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <i class="fas fa-headphones product-icon"></i>
+                                    <span>Sony WH-1000XM5</span>
+                                </div>
+                            </td>
+                            <td><span class="price">💲 349$</span></td>
+                            <td><span class="duration">⏰ متوفر</span></td>
+                            <td><span class="rating">⭐ 4.7/5</span></td>
+                            <td><a href="product.html?id=3" class="details-btn">عرض التفاصيل</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <i class="fas fa-watch product-icon"></i>
+                                    <span>Apple Watch Ultra 2</span>
+                                </div>
+                            </td>
+                            <td><span class="price">💲 799$</span></td>
+                            <td><span class="duration">⏰ متوفر</span></td>
+                            <td><span class="rating">⭐ 4.6/5</span></td>
+                            <td><a href="product.html?id=4" class="details-btn">عرض التفاصيل</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <i class="fas fa-tablet-alt product-icon"></i>
+                                    <span>iPad Pro M4</span>
+                                </div>
+                            </td>
+                            <td><span class="price">💲 1,099$</span></td>
+                            <td><span class="duration">⏰ متوفر</span></td>
+                            <td><span class="rating">⭐ 4.8/5</span></td>
+                            <td><a href="product.html?id=5" class="details-btn">عرض التفاصيل</a></td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <div class="product-info">
+                                    <i class="fas fa-camera product-icon"></i>
+                                    <span>Canon EOS R6 Mark II</span>
+                                </div>
+                            </td>
+                            <td><span class="price">💲 2,499$</span></td>
+                            <td><span class="duration">⏰ متوفر</span></td>
+                            <td><span class="rating">⭐ 4.7/5</span></td>
+                            <td><a href="product.html?id=6" class="details-btn">عرض التفاصيل</a></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="view-all">
+                <a href="comparison.html" class="view-all-btn">عرض جميع المقارنات <i class="fas fa-arrow-left"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="container">
+            <h2 class="section-title">لماذا CompareHub؟</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>سرعة فائقة</h3>
+                    <p>مقارنات سريعة ودقيقة في ثوانٍ معدودة</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-check-circle"></i>
+                    </div>
+                    <h3>دقة المعلومات</h3>
+                    <p>بيانات موثوقة ومحدثة باستمرار</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>سهولة الاستخدام</h3>
+                    <p>واجهة بسيطة ومريحة للمستخدم</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>مجاناً تماماً</h3>
+                    <p>جميع المقارنات مجانية بدون رسوم</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>CompareHub</h3>
+                    <p>أفضل موقع لمقارنة المنتجات والخدمات بسهولة واحترافية</p>
+                </div>
+                <div class="footer-section">
+                    <h3>روابط سريعة</h3>
+                    <ul>
+                        <li><a href="index.html">الرئيسية</a></li>
+                        <li><a href="comparison.html">المقارنات</a></li>
+                        <li><a href="about.html">عن الموقع</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>تابعنا</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 CompareHub - جميع الحقوق محفوظة</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
